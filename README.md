@@ -1,5 +1,7 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="fotos/cabeca_escuro.webp"><img src="fotos/cabeca_claro.webp" alt="Planadores: uma ilha pintada à mão no Roblox" width="100%"></picture></p>
 
+<p align="center"><a href="https://www.roblox.com/games/80632215121691"><picture><source media="(prefers-color-scheme: dark)" srcset="fotos/jogar_escuro.webp"><img src="fotos/jogar_claro.webp" alt="Jogar no Roblox" width="280"></picture></a></p>
+
 <p align="center">
 <a href="#a_ilha"><picture><source media="(prefers-color-scheme: dark)" srcset="fotos/menu_a_ilha_escuro.webp"><img src="fotos/menu_a_ilha_claro.webp" alt="A ilha" width="18.8%"></picture></a>
 <a href="#o_mar"><picture><source media="(prefers-color-scheme: dark)" srcset="fotos/menu_o_mar_escuro.webp"><img src="fotos/menu_o_mar_claro.webp" alt="O mar" width="18.8%"></picture></a>
